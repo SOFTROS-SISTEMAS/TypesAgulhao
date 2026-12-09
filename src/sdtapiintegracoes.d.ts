@@ -49,6 +49,8 @@ export interface GxsdtApiIntegracoesprodutosgradesintegracoes {
 	integracaoCod: number;
 	filialCod: number;
 	estoque: number;
+	estoqueAtual: number;
+	estoqueDisponivel: number;
 	precoPromocional: number;
 	preco: number;
 	tipoEstoque: number;
